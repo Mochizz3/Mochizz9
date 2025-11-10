@@ -1,0 +1,264 @@
+/* Reset Dasar */
+body, h1, h2, h3, p, ul, li {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* 🎨 VARIAN WARNA MOCHIZZ (KUNING MUDA & Hijau WA) 🎨 */
+:root {
+    --primary-color: #FFDA47; /* KUNING MUDA CERAH (Aksen Utama) */
+    --secondary-color: #4CAF50; /* HIJAU WA */
+    --text-color: #333;
+    --background-light: #fefefe;
+    --background-white: #ffffff;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; 
+    line-height: 1.6;
+    color: var(--text-color);
+    background-color: var(--background-light); 
+}
+
+/* Navigasi */
+header {
+    background-color: var(--background-white);
+    padding: 15px 5%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.logo {
+    font-size: 1.5em;
+    font-weight: bold;
+    color: var(--primary-color); 
+}
+
+nav a {
+    color: var(--text-color);
+    text-decoration: none;
+    margin-left: 25px;
+    font-weight: 500;
+    transition: color 0.3s;
+}
+
+nav a:hover {
+    color: var(--primary-color);
+}
+
+/* Bagian Umum (Section) */
+section {
+    padding: 60px 5%;
+    text-align: center;
+}
+
+h2 {
+    font-size: 2.5em;
+    margin-bottom: 10px;
+    color: var(--primary-color);
+}
+
+.subtitle {
+    font-size: 1.1em;
+    margin-bottom: 40px;
+    color: #666;
+}
+
+/* === Hero Section (Home) === */
+.hero {
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    padding: 80px 5%;
+    background-color: var(--background-white);
+    min-height: 70vh;
+}
+
+.hero-content {
+    max-width: 500px;
+    text-align: left;
+}
+
+.hero h1 {
+    font-size: 3.5em;
+    margin-bottom: 15px;
+    color: var(--text-color);
+}
+
+.hero p {
+    font-size: 1.2em;
+    margin-bottom: 30px;
+}
+
+.hero-image img {
+    max-width: 400px;
+    height: auto;
+    border-radius: 15px; 
+    box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+}
+
+/* Tombol (Button) */
+.button {
+    display: inline-block;
+    padding: 12px 25px;
+    text-decoration: none;
+    border-radius: 5px;
+    font-weight: bold;
+    transition: background-color 0.3s, color 0.3s;
+}
+
+.button.primary {
+    background-color: var(--primary-color);
+    color: white;
+    border: 2px solid var(--primary-color);
+    /* Mengubah warna teks tombol utama menjadi hitam agar kontras dengan kuning */
+    color: #333; 
+}
+
+.button.primary:hover {
+    background-color: transparent;
+    color: var(--primary-color);
+}
+
+.button.secondary {
+    background-color: var(--secondary-color); 
+    color: white;
+    border: 2px solid var(--secondary-color);
+}
+
+.button.secondary:hover {
+    background-color: transparent;
+    color: var(--secondary-color);
+}
+
+/* === Menu Section === */
+.menu-section {
+    background-color: var(--background-light);
+}
+
+.menu-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 30px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.menu-item {
+    background-color: white;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.05);
+    text-align: center;
+    transition: transform 0.3s;
+}
+
+.menu-item:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 16px rgba(0,0,0,0.1);
+}
+
+.menu-item img {
+    width: 100%;
+    max-height: 200px;
+    object-fit: cover;
+    border-radius: 5px;
+    margin-bottom: 15px;
+}
+
+.menu-item h3 {
+    font-size: 1.5em;
+    margin-bottom: 5px;
+    color: var(--text-color);
+}
+
+.menu-item .price {
+    color: var(--primary-color);
+    font-weight: bold;
+    font-size: 1.2em;
+    margin-bottom: 10px;
+}
+
+.menu-item .description {
+    font-size: 0.9em;
+    color: #666;
+}
+
+/* === About & Contact Section === */
+.about-section, .contact-section {
+    text-align: left;
+    max-width: 900px;
+    margin: 0 auto;
+}
+
+.about-section h2, .contact-section h2 {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.about-section p {
+    margin-bottom: 15px;
+    text-align: justify;
+}
+
+.contact-info {
+    text-align: center;
+    margin-top: 30px;
+}
+
+.contact-info p {
+    margin-top: 20px;
+    font-size: 1.1em;
+    font-weight: 500;
+}
+
+/* Footer */
+footer {
+    background-color: #333;
+    color: white;
+    padding: 20px;
+    text-align: center;
+    font-size: 0.9em;
+}
+
+/* === Responsiveness (Untuk Tampilan Mobile) === */
+@media (max-width: 768px) {
+    
+    header {
+        flex-direction: column;
+        text-align: center;
+    }
+    
+    nav {
+        margin-top: 10px;
+    }
+    
+    nav a {
+        margin: 0 10px;
+        display: inline-block;
+    }
+    
+    .hero {
+        flex-direction: column;
+        text-align: center;
+    }
+    
+    .hero-content {
+        text-align: center;
+        margin-bottom: 30px;
+    }
+    
+    .hero-image img {
+        max-width: 80%;
+    }
+
+    .menu-grid {
+        grid-template-columns: 1fr; 
+    }
+}
